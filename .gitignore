@@ -1,0 +1,33 @@
+# 特定のファイルを除外
+*検討*.txt
+*メモ*.txt
+*memo*.txt
+*.ODS#
+list*.txt
+*.code*
+CLAUDE.md
+.venv
+.python*
+AGENT.*
+commit_log*.*
+pyp*.toml
+*.pdb
+*.obj
+
+# 特定のフォルダ（ディレクトリ）を丸ごと除外
+.claude/
+.crossnote/
+bk/
+log/
+cfg/
+test/
+result/
+script/
+get_new/
+ext_doc/
+Codex/
+ClaudeCode/
+02_shp/
+03_DEM/
+1*/
+3*/
